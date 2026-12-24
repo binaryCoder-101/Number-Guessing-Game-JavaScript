@@ -1,6 +1,6 @@
 'use strict';
 
-const numberGenerated = Math.trunc(Math.random()*20) + 1;
+let numberGenerated = Math.trunc(Math.random()*20) + 1;
 
 let score = Number(document.querySelector('.score').textContent);
 let highScore = Number(document.querySelector('.highscore').textContent);
@@ -44,7 +44,7 @@ document.querySelector('.again').addEventListener('click', () => {
      document.querySelector('body').style.backgroundColor = '#222';
      document.querySelector('.number').textContent = '?';
      document.querySelector('.guess').value = ' ';
-     const numberGenerated = Math.trunc(Math.random()*20) + 1;
+     numberGenerated = Math.trunc(Math.random()*20) + 1;
 
 })
 
